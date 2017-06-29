@@ -1,6 +1,4 @@
 # Introduction
-test intro* 
-ii* 
 
 # Processing 
 
