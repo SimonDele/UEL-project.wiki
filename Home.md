@@ -10,6 +10,8 @@
 
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/NbAdsWorld.png)
 
+![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/DistrubtionPerCategory.png)
+
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/DrugsWorld.png)
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/mapDrugsEurope.png)
 
