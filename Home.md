@@ -8,15 +8,45 @@
 
 # Statistics
 
+We have perform basics statics in order to discover the database. 
+
+1. First of all, here is a general view of ads distribution in the world. 
+
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/NbAdsWorld.png)
 
-![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/DistrubtionPerCategory.png)
+The bar-chart represents the 10 main dealers in the world regarding the number of ads.
+As we can see, US is the biggest dealer far ahead of other. Their number of ads is more than twice as big as the number of the second (UK). Moreover, most of these countries are developed countries, that is to say US and European countries. We can also notice that China and Afghanistan are presents.
+
+1. Now let's see the distribution of ads per category.
+
+![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/DistribPerCategory.png)
+
+At first sight, drugs and chemicals are principle products dealt in the black market. They represents more than 50% of the global market. It is also interesting to see that the second product that is sold is counterfeit and paper fraud. On top of that, we can notice that a small percentage concern Jewel, Gold and Weapon.
+
+1. Let's focus on Drugs Market now. 
 
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/DrugsWorld.png)
+
+ 
+by comparing the ratio between drugs ads and the total number of ads   
+-> Similar to first one, same model,
+-> big dealers of drugs + a lot of Europe
+Except : 
+China and India and Afghanistan Canada
+
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/mapDrugsEurope.png)
 
+Confirm that there are a lot Drug dealers in Europe. Main countries United Kingdom, Netherlands and Germany.
+
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/UK_Export.png)
+
+Confirm what we guessed before. Because 10 most products that are exported are drugs. 
+
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/China_Export.png)
+
+Chiane exports mainly 35% Jewelry, Drugs and than some electronics.
+So we can conclude that even if Drugs is still one principle products of deal, they also sell other products. Whereas European countries are mainly dealing drugs.
+
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/FR_Export.png)
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/FR_Import.png)
 
