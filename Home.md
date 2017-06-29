@@ -30,22 +30,31 @@ At first sight, drugs and chemicals are principle products dealt in the black ma
 At first sight, the chart is similar to the first one. This is coherent, indeed by comparing the ratio between drugs ads and the total number of ads,  we can deduced that there are mainly dealing drugs. This also match with the second chart that show us that drugs are the main product in the market. There are few exceptions such as Afghanistan which has been replaced by India and Canada has been reversed with China. 
 Finally, let's note  that drugs market is gathered in Europe and United States.
 
-### 4. 
+### 4. Take a global view of the drugs market in Europe with the following map.
+
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/mapDrugsEurope.png)
 
-Confirm that there are a lot Drug dealers in Europe. Main countries United Kingdom, Netherlands and Germany.
+Circles shows the amount of ads about drugs.
+The map confirm our assumptions that there are a lot of Drug dealers in Europe with, as major dealers countries, United Kingdom, Netherlands and Germany.
+
+### 5. 
 
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/UK_Export.png)
 
 Confirm what we guessed before. Because 10 most products that are exported are drugs. 
 
+### 6.
+
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/China_Export.png)
 
-Chiane exports mainly 35% Jewelry, Drugs and than some electronics.
+China exports mainly 35% Jewelry, Drugs and than some electronics.
 So we can conclude that even if Drugs is still one principle products of deal, they also sell other products. Whereas European countries are mainly dealing drugs.
 
+### 7.
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/FR_Export.png)
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/FR_Import.png)
+
+### 8.
 
 ![](https://github.com/SimonDele/UEL-project/blob/master/Stats/Images/PriceofDrugsWorld.png?raw=true)
 
